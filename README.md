@@ -119,7 +119,7 @@ Algumas imagens:
 
 
 ## Integrantes
-- Lucas Zeferino Baracat – RA: 10396267
+- Gustavo Micher - RA : 10737606 
 - Caio Mussi - RA : 10735885
 - Vitor Carneiro RA : 10748048
-- Gustavo Micher - RA : 10737606 
+- Lucas Zeferino Baracat – RA: 10396267
